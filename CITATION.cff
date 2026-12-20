@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Research Template
+message: "If you use this software, please cite it as below."
+authors:
+  - given-names: Anonymous
+    family-names: Author
+version: 0.1.0
+date-released: "2026-12-21"
+url: "https://github.com/MethLab-Maths/research-template"
